@@ -21,4 +21,5 @@ This list is an evergeen list of currently available compilers.
 * [Ransack](compiler_ransack.md)
 * [RubyLLM](compiler_rubyllm.md)
 * [Shrine](compiler_shrine.md)
+* [ViewComponent](compiler_viewcomponent.md)
 <!-- END_COMPILER_LIST -->
