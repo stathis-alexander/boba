@@ -31,5 +31,6 @@ group :development do
   gem "rubocop-sorbet"
   gem "state_machines"
   gem "sqlite3"
+  gem "view_component", "~> 4.25.0", require: false
   gem "yard"
 end
