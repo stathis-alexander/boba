@@ -98,6 +98,4 @@ Compilers for Gems, DSLs, or modules that are not publicly available will not be
 
 ### Releasing
 
-1. Bump the version in `lib/boba/version.rb`, and commit.
-2. Add a new tag: `git tag vX.Y.Z`.
-3. Then push `git push origin head vX.Y.Z`.
+From a clean, up-to-date `main`, run `just release X.Y.Z`. It bumps the version in `lib/boba/version.rb` and `Gemfile.lock`, commits, tags `vX.Y.Z`, and pushes after asking for confirmation. Pushing the tag triggers the release workflow, which publishes the gem to RubyGems.
